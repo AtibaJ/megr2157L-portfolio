@@ -51,5 +51,5 @@ Then I began to redesign the plunger to have a better look before slicing as sho
 
 <figure>
   <img src = "Screenshot 2026-11-09 023354.png" width = "500" height = "500">
-  <figcaption> Showing the fourth screenshot</figcaption>
+  <figcaption> Screenshot 2026-11-09 023607.png</figcaption>
 </figure> 
