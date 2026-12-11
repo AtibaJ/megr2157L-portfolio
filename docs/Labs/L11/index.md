@@ -40,3 +40,9 @@ For the next section I started with a circle and extruded it as shown below.
   <figcaption> Showing the third screenshot</figcaption>
 </figure> 
 
+Then I had to hollow out this circle to fit the plunger as shown below. 
+
+<figure>
+  <img src = "Screenshot 2026-11-09 023330.png" width = "500" height = "500">
+  <figcaption> Showing the third screenshot</figcaption>
+</figure> 
