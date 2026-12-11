@@ -208,7 +208,28 @@ The one slide summary for the headphone holders creation.
 
 
 
-## Video
+## Video (split into 3, 30second videos) 
+
+<figure>
+  <video controls width="500" height="500">
+    <source src="video1.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+</figure>  
+
+<figure>
+  <video controls width="500" height="500">
+    <source src="video2.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+</figure>  
+
+<figure>
+  <video controls width="500" height="500">
+    <source src="video3.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+</figure>  
 
 
 
