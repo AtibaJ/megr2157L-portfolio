@@ -1,13 +1,38 @@
 # Final Project – [Headphone Holder]
 
-## Objectives
+
+## Research : 
+
+## Spiral Design Process
+The Spiral Design Process (originally introduced by Barry Boehm for iterative risk-driven development and widely adapted to engineering design) cycles repeatedly through core stages rather than treating design as a strictly linear waterfall.
+
+Planning: Defines objectives, constraints, requirements, and scope for the upcoming cycle (such as manufacturability, print volume limits, or fit targets).
+
+Risk Analysis: Identifies technical, material, or schedule risks early—such as warping, tight clearances, or brittle features—and tests or mitigates them before committing to full fabrication.
+
+Engineering (Build/Prototype): Develops and refines the actual artifact or sub-assembly for that cycle, applying manufacturing rules and tolerances.
+
+Evaluation: Tests the current iteration against real-world needs and feedback, then feeds lessons learned into planning the next spiral loop.
+
+## Problem Definition : 
+
+## Problem 1 
+The things I found the most interesting were my lack of space on my desk. I often times have too much clutter on my desk due to a lack of space since moving
+into the dorms on campus. 
+
+## Problem 2
+A way to keep below the knee prosthetics from locking  during motions such as going up the stairs. I was told by my father that his below the knee prosthetic
+would sort of lock due to a screw in his leg from motions like climbing up stairs for example leading to slower assent. 
+
+## Problem 3
+Lastly a way to keep supplies out of your way when you need to focus on deep work sessions. I was told by my mother that she can't often focus at her desk 
+because of the things that can clutter it and I think an interesting solution would be to find a way to make it out of sight and mind. 
+
+## Selction
 
 For my design I wanted to create something that could free up more space on my desk so I decided to create a headphone holder.
 I did this because the headphones on my desk create the biggest problems with my own storage space and this is a problem, I've noticed
-with a lot of people who play games often. 
-
-
-## Problem to Solve
+with a lot of people who play games often. To solve this I had to consider solving these factors. 
  - More space on the desk
  - Not adding anything that can be just thrown away
  - Works with my desk
