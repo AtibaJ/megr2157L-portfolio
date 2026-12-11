@@ -118,4 +118,11 @@ placement directly affect flatness, roundness, and snap-tab accuracy; inspecting
 SLA vs. FDM Snap Fits: FDM parts rely on extruded thermoplastic beads with stronger interlayer anisotropy and often greater bending compliance in PLA, whereas 
 SLA parts deliver finer geometry and smoother surfaces but require careful strain management so brittle/stiff resin tabs do not snap off.
 
+## Total time 
+
+- Rough Idea : 2 hours
+- Cad Design : 2 hours
+- Printing : 1 Hours
+- Total time : 5 hours
+
 
