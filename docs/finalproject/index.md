@@ -94,10 +94,72 @@ The Feedback I would get is shown below:
 
 ## Part 2
 
+# Worksheet (Randy) 
+
+Front of Randy's feedback 
+
+<figure>
+  <img src = "Randy_1.jpeg" width = "100" height = "100""
+  <figcaption> Showing the first worksheet of Randy's feedback</figcaption>
+</figure> 
+
+Back of Randy's Feedback 
+
+<figure>
+  <img src = "Randy_2.jpeg" width = "100" height = "100""
+  <figcaption> Showing the second part of worksheet of Randy's feedback</figcaption>
+</figure> 
+
+What I needed to fix according to Randy's feedback 
+
+<ul>
+ <li> Quicker time for the clamp to screw in, and I should have a better slicing software.</li>
+</ul>
+
+# Response 
+
+<ul>
+ <li>To fix the clamp time I just had to the thread count of the screws to cut down on the supports in the printer. The slicing software means from creo 
+ to the printer I should fix the way the file is printed off so it would be smooth when printing out.</li>
+</ul>
+
+
+# Worksheet (maxwell's) 
+
+Front of maxwell's worksheet
+
+<figure>
+  <img src = "Well_1.jpeg" width = "100" height = "100""
+  <figcaption> Showing the first worksheet of maxwell's feedback</figcaption>
+</figure> 
+
+Back of maxwell's worksheet 
+
+<figure>
+  <img src = "Well_2.jpeg" width = "100" height = "100""
+  <figcaption> Showing the first worksheet of maxwell's feedback</figcaption>
+</figure> 
+
+
 For the second go around I would create a thread that can be taken apart to fix the threading issue as shown below
 
 I would also make the distrubtion of everything larger so I wouldn't have to worry about desk size anymore the final build can be 
 shown below.
+
+what I needed to fix according to maxwells feedback 
+
+<ul>
+ <li> Being able to adjust the table height, adjustable headphone slot</li>
+</ul>
+
+# Response
+
+<ul>
+ <li> Instead of  making it adjustable I'll just  make everything bigger as it will fix every single one of these problems</li>
+</ul>
+
+
+## Refinment
 
 
 <figure>
