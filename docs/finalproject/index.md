@@ -161,6 +161,23 @@ what I needed to fix according to maxwells feedback
 
 ## Refinment
 
+This is the changed of the screw 
+
+<figure>
+  <img src = "Long_Screw.png" width = "100" height = "100""
+  <figcaption> Showing the second screw </figcaption>
+</figure> 
+
+As you can see this screw has a different handle for an easier use case, it also is a bit tighter on the threads to reduce the stoppage because of supports. 
+
+<figure>
+  <img src = "Long_hook.png" width = "100" height = "100""
+  <figcaption> Showing the second hook </figcaption>
+</figure> 
+
+As you can see this is the longer hook it allows you to use this upon any surface, it also is a bit longer on the headphones side so you don't have to worry 
+about the size of your headphones.
+
 
 <figure>
   <video controls width="500" height="500">
