@@ -68,7 +68,7 @@ Then I began to redesign the plunger to have a better look before slicing as sho
 ## Photos 
 
 <figure>
-  <img src = "Screenshot 2026-11-09 023607.png" width = "500" height = "500">
+  <img src = "prusa.png" width = "500" height = "500">
   <figcaption> Showing the sixth screenshot</figcaption>
 </figure> 
 
