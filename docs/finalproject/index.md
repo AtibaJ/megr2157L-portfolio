@@ -183,9 +183,21 @@ about the size of your headphones.
 
 
 <figure>
-  <img src = "Long_hook.png" width = "500" height = 500""
-  <figcaption> Showing the second hook </figcaption>
+  <img src = "Headphone_1.jpeg" width = "500" height = 500""
+  <figcaption> Showing the final project </figcaption>
 </figure> 
+
+<figure>
+  <img src = "Headphone_2.jpeg" width = "500" height = 500""
+  <figcaption> Showing the final project </figcaption>
+</figure> 
+
+<figure>
+  <img src = "Headphone_3.jpeg" width = "500" height = 500""
+  <figcaption> Showing the final project </figcaption>
+</figure> 
+
+
 
 
 
