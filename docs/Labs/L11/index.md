@@ -50,6 +50,25 @@ Then I had to hollow out this circle to fit the plunger as shown below.
 Then I began to redesign the plunger to have a better look before slicing as shown below. 
 
 <figure>
-  <img src = "Screenshot 2026-11-09 023354.png" width = "500" height = "500">
+  <img src = "Screenshot 2026-11-09 023607.png" width = "500" height = "500">
   <figcaption> Showing the fifth screenshot</figcaption>
 </figure> 
+
+
+## Preslicing 
+
+<ul>
+  <li> Printer used : Houmous petrol </li>
+  <li> Resin used : Clear resin</li>
+  <li> Layout : Long ways across the board </li>
+  <li> Isotropic : since UV laser/light exposure cross-links layers chemically</li>
+  <li> Clearance and Slicer: 0.100 mm in PreForm job settings</li>
+</ul>
+
+## Photos 
+
+<figure>
+  <img src = "Screenshot 2026-11-09 023607.png" width = "500" height = "500">
+  <figcaption> Showing the sixth screenshot</figcaption>
+</figure> 
+
