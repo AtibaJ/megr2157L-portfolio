@@ -30,13 +30,13 @@ Next I revolved it as shown below.
 
 <figure>
   <img src = "Screenshot 2026-11-09 021028.png" width = "500" height = "500">
-  <figcaption> Showing the first screenshot</figcaption>
+  <figcaption> Showing the second screenshot</figcaption>
 </figure> 
 
 For the next section I started with a circle and extruded it as shown below. 
 
 <figure>
-  <img src = "Screenshot 2026-11-09 021028.png" width = "500" height = "500">
-  <figcaption> Showing the first screenshot</figcaption>
+  <img src = "Screenshot 2026-11-09 023330.png" width = "500" height = "500">
+  <figcaption> Showing the third screenshot</figcaption>
 </figure> 
 
