@@ -44,5 +44,12 @@ Then I had to hollow out this circle to fit the plunger as shown below.
 
 <figure>
   <img src = "Screenshot 2026-11-09 023354.png" width = "500" height = "500">
-  <figcaption> Showing the third screenshot</figcaption>
+  <figcaption> Showing the fourth screenshot</figcaption>
+</figure> 
+
+Then I began to redesign the plunger to have a better look before slicing as shown below. 
+
+<figure>
+  <img src = "Screenshot 2026-11-09 023354.png" width = "500" height = "500">
+  <figcaption> Showing the fourth screenshot</figcaption>
 </figure> 
