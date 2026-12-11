@@ -75,6 +75,16 @@ Then I began to redesign the plunger to have a better look before slicing as sho
 
 ## Post Processing 
 
+## Baking
+
+
+<figure>
+  <video controls width="500" height="500">
+    <source src="L10 Video.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+</figure>  
+
 ## Validation 
 
 The fit worked perfectly snapped into place and exits with ease photo of the print below. 
