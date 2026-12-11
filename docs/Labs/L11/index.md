@@ -20,6 +20,11 @@ assembly or disassembly.
 
 To start and to create the plunger I did a basic sketch and revolve around the y axis as shown below. 
 
+<figure>
+  <img src = "L10_3.png" width = "500" height = "500">
+  <figcaption> Showing the fifth screenshot</figcaption>
+</figure> 
+
 
 
 
