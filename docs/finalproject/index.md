@@ -164,14 +164,14 @@ what I needed to fix according to maxwells feedback
 This is the changed of the screw 
 
 <figure>
-  <img src = "Long_Screw.png" width = "100" height = "100""
+  <img src = "Long_Screw.png" width = "500" height = "500""
   <figcaption> Showing the second screw </figcaption>
 </figure> 
 
 As you can see this screw has a different handle for an easier use case, it also is a bit tighter on the threads to reduce the stoppage because of supports. 
 
 <figure>
-  <img src = "Long_hook.png" width = "100" height = "100""
+  <img src = "Long_hook.png" width = "500" height = 500""
   <figcaption> Showing the second hook </figcaption>
 </figure> 
 
