@@ -75,4 +75,13 @@ Then I began to redesign the plunger to have a better look before slicing as sho
 
 ## Post Processing 
 
+## Validation 
+
+The fit worked perfectly snapped into place and exits with ease photo of the print below. 
+
+<figure>
+  <img src = "prusa.png" width = "500" height = "500">
+  <figcaption> Showing the seventh screenshot</figcaption>
+</figure> 
+
 
