@@ -18,6 +18,8 @@ assembly or disassembly.
 
 ## Cad 
 
+To start and to create the plunger I did a basic sketch and revolve around the y axis as shown below. 
+
 
 
 
