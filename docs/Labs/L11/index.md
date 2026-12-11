@@ -77,10 +77,27 @@ Then I began to redesign the plunger to have a better look before slicing as sho
 
 ## Baking
 
+<figure>
+  <video controls width="500" height="500">
+    <source src="Baking.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+</figure>  
+
+## Printing 
 
 <figure>
   <video controls width="500" height="500">
-    <source src="L10 Video.mp4" type="video/mp4">
+    <source src="Printing (1).mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+</figure>  
+
+## Curing 
+
+<figure>
+  <video controls width="500" height="500">
+    <source src="Curing.mp4" type="video/mp4">
     Your browser does not support the video tag.
   </video>
 </figure>  
@@ -93,5 +110,12 @@ The fit worked perfectly snapped into place and exits with ease photo of the pri
   <img src = "IMG_8223.jpeg" width = "500" height = "500">
   <figcaption> Showing the seventh screenshot</figcaption>
 </figure> 
+
+## Lessons Learned
+Resin Flexibility & Clearance Challenges: Balancing snap-fit stiffness and allowable deflection in clear resin requires generous root fillets, controlled 
+undercut depth, and realistic clearances that account for resin stiffness and post-cure shrinkage. SLA Tolerances & Orientation: Orientation and support
+placement directly affect flatness, roundness, and snap-tab accuracy; inspecting for unsupported minima and cups in PreForm prevents print defects.
+SLA vs. FDM Snap Fits: FDM parts rely on extruded thermoplastic beads with stronger interlayer anisotropy and often greater bending compliance in PLA, whereas 
+SLA parts deliver finer geometry and smoother surfaces but require careful strain management so brittle/stiff resin tabs do not snap off.
 
 
