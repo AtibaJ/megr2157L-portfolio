@@ -202,7 +202,7 @@ about the size of your headphones.
 The one slide summary for the headphone holders creation. 
 
 <figure>
-  <img src = "One slide.png" width = "500" height = 500""
+  <img src = "One Slide.png" width = "500" height = 500""
   <figcaption> Showing the final project </figcaption>
 </figure> 
 
