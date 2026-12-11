@@ -1,12 +1,23 @@
-# A11 – Motor Selection
+# L11 – Snap Fit Design 
 
-## Objective
+## Snap Fit research - 
+In Snap-Fit Joints for Plastics – A Design Guide, snap joints rely on the elastic deflection of a feature during assembly so it clears an undercut and recovers into engagement. For a two-part syringe (a barrel and plunger assembly), a cantilever snap-fit—such as cantilevered tabs/hooks at the plunger tip or barrel collar—is well suited because flexural bending along a beam allows controlled deflection and clear engagement/retention
+
+<ul>
+  <li> First pitfall, Deflection and permissible strain:excessive bending or too deep an undercut increases outer-fiber strain and risks permanent set or cracking.
+  </li>
+  <li> Second Pitfall, Undercut and mating force relationships: Shallow lead-in chamfers/angles ease assembly, while steeper retention faces increase resistance to separation.</li>
+</ul>
+
+## SLA Clear Resin Considerations
+
+In SLA printing, photopolymer parts behave differently from injection-molded thermoplastics: resin curing and layer-by-layer photopolymerization can introduce
+subtle dimensional shifts, volumetric shrinkage during UV post-curing, and lower elongation before fracture than tough unfilled thermoplastics. For a Clear Resin 
+snap-fit syringe, I had to  design the cantilever beam with enough length and generous root filleting so it can deflect smoothly without snapping brittlely during 
+assembly or disassembly.
+
+## Cad 
 
 
-## Analyze
 
 
-## Decide
-_Reference your concept selection (Pugh matrix) here. How does this design follow from that decision?_
-
-## Communicate
