@@ -21,10 +21,16 @@ assembly or disassembly.
 To start and to create the plunger I did a basic sketch and revolve around the y axis as shown below. 
 
 <figure>
-  <img src = "L10_3.png" width = "500" height = "500">
-  <figcaption> Showing the fifth screenshot</figcaption>
+  <img src = "Screenshot 2026-11-09 020911.png" width = "500" height = "500">
+  <figcaption> Showing the first screenshot</figcaption>
 </figure> 
 
 
+Next I revolved it as shown below. 
+
+<figure>
+  <img src = "Screenshot 2026-11-09 020911.png" width = "500" height = "500">
+  <figcaption> Showing the first screenshot</figcaption>
+</figure> 
 
 
