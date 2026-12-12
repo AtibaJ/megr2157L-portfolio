@@ -55,6 +55,46 @@ Then I began to redesign the plunger to have a better look before slicing as sho
 </figure> 
 
 
+Next I created the female coupling for the plunger as shown below, 
+
+<figure>
+  <img src = "plungerslot.png" width = "500" height = "500">
+  <figcaption> Showing the new file </figcaption>
+</figure> 
+
+I would create this using parametric equations for the distance as well as the radius of the hole that would accept the plunger. I decided to name the radius 
+plunger hole and the distance the length since it's the length of the plunger as well. 
+
+<figure>
+  <img src = "Plungerslot2.png" width = "500" height = "500">
+  <figcaption> Showing the new parametric equations </figcaption>
+</figure> 
+
+Next, I would design a circle using the equations  
+
+<figure>
+  <img src = "plungerslot3.png" width = "500" height = "500">
+  <figcaption> Showing the new parametric equations </figcaption>
+</figure> 
+
+
+Then extrude it to the height and round it. 
+
+<figure>
+  <img src = "plungerslot4.png" width = "500" height = "500">
+  <figcaption> Showing the new parametric equations </figcaption>
+</figure> 
+
+Then finally shell it to the distance of the inner radius of the plunger. 
+
+<figure>
+  <img src = "plungerslot5.png" width = "500" height = "500">
+  <figcaption> Showing the new parametric equations </figcaption>
+</figure> 
+
+
+
+
 ## Preslicing 
 
 <ul>
