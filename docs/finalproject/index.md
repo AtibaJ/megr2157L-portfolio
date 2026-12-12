@@ -14,6 +14,40 @@ Engineering (Build/Prototype): Develops and refines the actual artifact or sub-a
 
 Evaluation: Tests the current iteration against real-world needs and feedback, then feeds lessons learned into planning the next spiral loop.
 
+## FDM AnisotropyFused Deposition Modeling (FDM) 
+
+builds parts layer by layer by extruding molten thermoplastic lines that fuse onto adjacent beads and prior layers. Because thermal bonding across layer 
+boundaries is typically weaker than continuous polymer chains along the extrusion path, FDM parts exhibit anisotropic mechanical properties:
+
+<ul> <li> Directional Behavior: Strength, stiffness, and elongation are generally highest along the extrusion/toolpath direction (X/Y in-plane) and lowest 
+ perpendicular to the layers (Z build axis), where interlayer fusion is weaker and stress concentrations easily cause delamination.</li>
+ 
+<li>Impact on Prototype Design: Snap tabs, thin cantilevers, or clips printed with layer lines running across the bend axis can split between layers under 
+ tension or bending. Conversely, holes and cylindrical bosses can become slightly out-of-round or undersized due to extrusion spread and corner/seam 
+ effects.Mitigation & Leverage Strategies:Orient critical load-bearing features so continuous extrusion paths run along primary tension/bending axes rather 
+ than across layer seams.</li>
+
+</ul>
+
+## SLA Shrinkage
+Stereolithography (SLA) cures liquid photopolymer resin layer by layer using light, followed by solvent washing and UV post-curing. Even though liquid-to-solid polymerization is relatively uniform compared to fused filament extrusion, dimensional changes still occur:
+
+<ul>
+ <li>Photopolymer resins experience polymerization shrinkage during initial curing and post-cure shrinkage during UV/thermal finishing—commonly on the order of roughly 1–2% linear / post-cure shrinkage
+ </li>
+<li>
+ Different resins (standard, tough, flexible, or clear formulations) vary in stiffness, elongation at break, and shrinkage behavior, so clearances should be verified with the actual resin and post-cure routine used.
+</li>
+</ul>
+
+## Laser Cut Kerf
+
+Laser cutting removes material along a narrow path as the focused beam melts, burns, or vaporizes the stock. The width of material removed is the kerf, which typically ranges around 0.08–0.3+ mm depending on the material (such as acrylic vs. plywood/MDF), sheet thickness, laser power, speed, and focus.
+
+<ul>
+ <li>Impact on Fit, Joints, and Accuracy: Because the beam centers on or follows the cut path and removes material, cutouts/slots end up slightly larger and 
+  cutout tabs/inserts end up slightly smaller than nominal CAD lines.</li>
+</ul>
 ## Problem Definition : 
 
 ## Problem 1 
